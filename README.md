@@ -33,22 +33,22 @@ Me considero una persona proactiva, en constante formación técnica y con un fu
 ### 🏪 DondeSiempre Web Site
 **Tecnologías:** Java · NestJS · Gestión de Equipos  
 Desarrollo de una aplicación web orientada al comercio local en Sevilla. En este proyecto asumí el rol de gestión y colaboración coordinando a un equipo de 18 personas para llevar el producto a cabo.
-🔗 [Ver Repositorio →](https://github.com/ispp-knot) *(Reemplaza con tu enlace real)*
+🔗 [Ver Repositorio →](https://github.com/ispp-knot) 
 
 ### 🎮 Project Icarus Game *(En desarrollo)*
 **Tecnologías:** NestJS (Backend) · Next.js (Frontend)  
 Desarrollo Full-stack de un videojuego web interactivo. Actualmente cuenta con toda la base funcional implementada y se encuentra en fase activa de expansión de mecánicas y mejoras.
-🔗 [Ver Repositorio →](https://github.com/Miguelgarviz/proyect_icarus) *(Reemplaza con tu enlace real)*
+🔗 [Ver Repositorio →](https://github.com/Miguelgarviz/proyect_icarus)
 
 ### 🧴 Aplicación de Cosméticos Django
 **Tecnologías:** Python · Django · Full-stack  
 Desarrollo completo de una plataforma web funcional de gestión y catálogo de productos cosméticos utilizando la arquitectura y potencia del framework Django.
-🔗 [Ver Repositorio →](https://github.com/PepeCoral/orchid-cosmetics) *(Reemplaza con tu enlace real)*
+🔗 [Ver Repositorio →](https://github.com/PepeCoral/orchid-cosmetics)
 
 ### 📊 Experimento NoSQL con Nodos Distribuidos
 **Tecnologías:** MongoDB  
 Implementación, análisis y pruebas de rendimiento de una base de datos NoSQL basada en MongoDB utilizando una arquitectura de nodos distribuidos para asegurar escalabilidad y alta disponibilidad.
-🔗 [Ver Repositorio →](https://github.com/Miguelgarviz/CBD-MongoDB) *(Reemplaza con tu enlace real)*
+🔗 [Ver Repositorio →](https://github.com/Miguelgarviz/CBD-MongoDB) 
 
 > 🛠️ **Más proyectos:** Desarrollo en analítica de IA, integraciones CI/CD y despliegues web disponibles en mi [perfil principal de GitHub](https://github.com/Miguelgarviz).
 
@@ -76,7 +76,7 @@ Además del desarrollo técnico, dedico gran parte de mi tiempo a potenciar habi
 
 * 📧 **Email:** [miguelgvizcaino@gmail.com](mailto:miguelgvizcaino@gmail.com)
 * 📍 **Ubicación:** Sevilla, España
-* 💼 **LinkedIn:** [linkedin.com/in/tu-perfil](https://www.linkedin.com/in/miguel-garcía-vizcaíno-7aa09a269/) *(Añade tu enlace real aquí)*
+* 💼 **LinkedIn:** [linkedin.com/in/tu-perfil](https://www.linkedin.com/in/miguel-garcía-vizcaíno-7aa09a269/)
 
 ---
 © Miguel García Vizcaíno
